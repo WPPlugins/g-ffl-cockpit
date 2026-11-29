@@ -124,6 +124,11 @@ class G_Ffl_Cockpit
         require_once plugin_dir_path(dirname(__FILE__)) . 'admin/class-g-ffl-cockpit-admin.php';
 
         /**
+         * The class responsible for defining all actions that occur in the admin area.
+         */
+        require_once plugin_dir_path(dirname(__FILE__)) . 'admin/custom-product-section.php';
+
+        /**
          * The class responsible for defining all actions that occur in the public-facing
          * side of the site.
          */
@@ -166,7 +171,28 @@ class G_Ffl_Cockpit
         $plugin_admin = new G_ffl_Cockpit_Admin($this->get_plugin_name(), $this->get_version());
 
         $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_styles');
+
         $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts');
+
+        add_action('admin_enqueue_scripts', function($hook) {
+            // Only load on their specific pages
+            if ($hook !== 'toplevel_page_g-ffl-cockpit') return;
+            wp_enqueue_style('bootstrap', '...', array(), '1.0.0');
+        });
+        
+        // Add conflict handling hooks
+        $this->loader->add_action('admin_init', $plugin_admin, 'admin_init_conflicts');
+        $this->loader->add_action('wp_footer', $plugin_admin, 'handle_script_conflicts');
+
+        // Restrict cockpit access for specific users (e.g., Product Search only)
+        $this->loader->add_action('admin_init', $plugin_admin, 'maybe_restrict_cockpit_access');
+        // Ensure allowlisted/cap-based Product Search users can pass the Cockpit page capability check.
+        // Register immediately (not on admin_init) so the filter exists during admin routing.
+        $plugin_admin->register_cockpit_cap_filter();
+        $this->loader->add_action('admin_menu', $plugin_admin, 'maybe_cleanup_admin_menu_for_restricted_users', 999);
+        $this->loader->add_action('admin_head', $plugin_admin, 'maybe_output_restricted_ui_css');
+        $this->loader->add_action('admin_footer', $plugin_admin, 'maybe_output_restricted_ui_js');
+        $this->loader->add_action('after_setup_theme', $plugin_admin, 'maybe_hide_admin_bar_for_restricted_users');
 
         $this->loader->add_action('admin_menu', $plugin_admin, 'ffl_load_menu');
     }
@@ -185,6 +211,13 @@ class G_Ffl_Cockpit
 
         $this->loader->add_action('wp_enqueue_scripts', $plugin_public, 'enqueue_styles');
         $this->loader->add_action('wp_enqueue_scripts', $plugin_public, 'enqueue_scripts');
+
+        // Store managers/admins: link the UPC in the product attributes table to
+        // the FFL Cockpit Product Search tool pre-searched for that UPC.
+        $this->loader->add_filter('woocommerce_display_product_attributes', $plugin_public, 'link_upc_attribute_to_product_search', 10, 2);
+        // DOM-based fallback for Elementor/custom product templates that render
+        // the UPC outside the standard attributes template.
+        $this->loader->add_action('wp_footer', $plugin_public, 'output_upc_search_link_script');
 
         //$this->loader->add_action('woocommerce_before_checkout_form', $plugin_public, 'ffl_woo_checkout', 10);
         //$this->loader->add_action('woocommerce_before_checkout_billing_form', $plugin_public, 'ffl_woo_checkout', 11);

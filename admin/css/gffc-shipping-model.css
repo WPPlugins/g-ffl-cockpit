@@ -1,0 +1,184 @@
+/* Match the GunBroker panels' palette, typography, controls and disclosures. */
+.gffc-shipping-model { max-width:1200px; padding:20px 0; color:#253447; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+.gffc-shipping-model * { box-sizing:border-box; }
+.gffc-shipping-model .gfs-wizard-steps { display:flex; gap:8px; list-style:none; padding:0; margin:0 0 18px; }
+.gffc-shipping-model .gfs-wizard-steps li { flex:1; padding:8px; background:#f0f3f6; border-radius:4px; font-size:13px; }
+.gffc-shipping-model .gfs-wizard-steps [aria-current] { background:#e6f1fa; color:#185e8e; font-weight:700; box-shadow:inset 0 -3px #2271b1; }
+.gffc-shipping-model .gfs-checkout-action { padding:14px; margin:14px 0; border-left:4px solid #b07608; background:#fff8e7; overflow-wrap:anywhere; }
+.gffc-shipping-model .gfs-checkout-action p { margin:6px 0; }
+.gffc-shipping-model .gfs-rule-label { min-width:0; }
+.gffc-shipping-model .gfs-rule-outcome { margin:4px 0 0; overflow-wrap:anywhere; }
+.gffc-shipping-model .gfs-settings-link { display:inline-block; margin:8px 16px 0 0; }
+.gffc-shipping-model h3 { margin:26px 0 10px; font-size:18px; font-weight:600; color:#253447; }
+.gffc-shipping-model p { margin:0 0 14px; font-size:14px; line-height:1.6; }
+.gffc-shipping-model small { color:#536376; font-weight:400; }
+.gffc-shipping-model small { display:block; margin-top:7px; font-size:13px; line-height:1.5; }
+.gffc-shipping-model .gfs-check { display:flex; align-items:flex-start; gap:9px; margin:10px 0; font-size:14px; font-weight:500; cursor:pointer; }
+.gffc-shipping-model .gfs-check input { flex:0 0 auto; width:16px; height:16px; margin:3px 0 0; accent-color:#2271b1; }
+.gffc-shipping-model .gfs-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:16px 0; align-items:start; }
+.gffc-shipping-model .gfs-field { display:block; min-width:0; margin:12px 0; }
+.gffc-shipping-model .gfs-grid>.gfs-field { margin:0; }
+.gffc-shipping-model .gfs-field>span { display:block; margin-bottom:6px; font-size:14px; font-weight:600; }
+.gffc-shipping-model .gfs-field input,.gffc-shipping-model .gfs-field select { display:block; width:100%; max-width:none; min-height:42px; padding:8px 10px; margin:0; border:1px solid #8c9aaa; border-radius:5px; background:#fff; color:#253447; font-family:inherit; font-size:14px; line-height:1.5; box-shadow:none; }
+.gffc-shipping-model fieldset { min-width:0; padding:16px; border:1px solid #d4dce5; border-radius:6px; background:#fff; }
+.gffc-shipping-model legend { float:none; width:auto; max-width:100%; margin:0; padding:0 6px; color:#253447; font-size:14px; font-weight:600; line-height:1.5; }
+.gffc-shipping-model .gfs-rule { margin:14px 0; border:1px solid #d4dce5; border-radius:8px; background:#fff; }
+.gffc-shipping-model summary { display:flex; align-items:center; gap:12px; padding:16px 18px; color:#495057; font-size:16px; font-weight:600; line-height:1.5; list-style:none; text-align:left; cursor:pointer; overflow-wrap:anywhere; }
+.gffc-shipping-model summary::-webkit-details-marker { display:none; }
+.gffc-shipping-model summary::marker { content:''; }
+.gffc-shipping-model summary::before { content:''; display:inline-block; flex:0 0 22px; width:22px; height:22px; border:1px solid #000; border-radius:3px; background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor); background-size:12px 2px,2px 12px; background-position:center; background-repeat:no-repeat; }
+.gffc-shipping-model details[open]>summary::before { background-size:12px 2px,0 0; }
+.gffc-shipping-model .gfs-rule>summary { min-height:64px; background:#f8fafc; border-radius:8px; }
+.gffc-shipping-model .gfs-rule[open]>summary { margin-bottom:16px; border-bottom:1px solid #e2e8ef; border-radius:8px 8px 0 0; }
+.gffc-shipping-model summary:hover { background-color:#edf4fa; }
+.gffc-shipping-model .gfs-rule-body { padding:0 20px 20px; }
+.gffc-shipping-model .gfs-rule-body>details>summary { padding:12px 0; }
+.gffc-shipping-model .gfs-rule>summary { display:grid; grid-template-columns:22px minmax(0,1fr) auto; }
+.gffc-shipping-model .gfs-rule-title { min-width:0; overflow-wrap:anywhere; }
+.gffc-shipping-model .gfs-tools { grid-column:3; grid-row:1; display:flex; align-items:center; gap:6px; cursor:default; }
+.gffc-shipping-model .gfs-rule-grip { cursor:grab; touch-action:none; }
+.gffc-shipping-model .gfs-rule-grip:active { cursor:grabbing; }
+.gffc-shipping-model .gfs-rule-grip svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; pointer-events:none; }
+.gffc-shipping-model button.button { display:inline-flex; align-items:center; justify-content:center; min-height:38px; max-width:100%; height:auto; padding:8px 12px; border:1px solid #64788d; border-radius:4px; background:#fff; color:#254d70; font-family:inherit; font-size:14px; font-weight:500; line-height:1.4; text-align:center; white-space:normal; cursor:pointer; box-shadow:none; }
+.gffc-shipping-model button.button:hover { background:#edf4fa; }
+.gffc-shipping-model button.gfs-primary { border-color:#2271b1; background:#2271b1; color:#fff; font-weight:600; }
+/* Keep primary labels readable when WordPress adds button interaction colors. */
+.gffc-shipping-model button.gfs-primary:hover,
+.gffc-shipping-model button.gfs-primary:focus,
+.gffc-shipping-model button.gfs-primary:active { background:#185b92; border-color:#185b92; color:#fff; }
+.gffc-shipping-model button:disabled { opacity:.5; cursor:default; }
+.gffc-shipping-model button:focus-visible,.gffc-shipping-model summary:focus-visible,.gffc-shipping-model input:focus-visible,.gffc-shipping-model select:focus-visible { outline:2px solid #2271b1; outline-offset:2px; }
+.gffc-shipping-model .gfs-errors { padding:12px 14px; border-left:3px solid #b32d2e; border-radius:4px; background:#fff5f5; color:#a12828; font-weight:600; }
+.gffc-shipping-model .gfs-errors:empty { display:none; }
+.gffc-shipping-model .gfs-add-rule { display:flex; flex-wrap:wrap; align-items:flex-end; gap:12px; margin:20px 0; }
+.gffc-shipping-model .gfs-add-rule button { min-height:42px; }
+.gffc-shipping-model .gfs-secondary { margin:12px 0; }
+.gffc-shipping-model .gfs-secondary>summary { padding:10px 0; font-size:14px; font-weight:500; }
+.gffc-shipping-model .gfs-secondary>summary::before { flex-basis:16px; width:16px; height:16px; background-size:8px 1px,1px 8px; }
+.gffc-shipping-model .gfs-secondary[open]>summary::before { background-size:8px 1px,0 0; }
+.gffc-shipping-model .gfs-rule-basics { grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr); }
+.gffc-shipping-model .gfs-condition { min-width:0; }
+.gffc-shipping-model .gfs-condition button.gfs-condition-remove { margin-top:10px; }
+.gffc-shipping-model .gfs-condition fieldset>.gfs-grid { margin:0; }
+.gffc-shipping-model .gfs-condition-value { margin:0; }
+.gffc-shipping-model .gfs-condition-value>span { display:none; }
+.gffc-shipping-model .gfs-rule-list { position:relative; }
+.gffc-shipping-model .gfs-sorting { overflow-anchor:none; }
+.gffc-shipping-model .gfs-sorting>.gfs-rule[hidden] { display:none; }
+.gffc-shipping-model .gfs-drop-slot { display:flex; align-items:center; justify-content:center; box-sizing:border-box; margin:14px 0; border:2px dashed #92abc2; border-radius:8px; background:#edf4fa; color:#315779; font-size:13px; pointer-events:none; }
+.gffc-shipping-model .gfs-drag-preview { position:fixed; z-index:10000; pointer-events:none; will-change:transform; }
+.gffc-shipping-model .gfs-drag-preview>.gfs-rule { margin:0; border-color:#2271b1; box-shadow:0 10px 28px rgba(37,52,71,.22); }
+.gffc-shipping-model .gfs-drag-preview summary { cursor:grabbing; }
+@media(prefers-reduced-motion:reduce) {
+    .gffc-shipping-model .gfs-rule { animation:none; transition:none; }
+}
+/* Same selector tokens and icon classes as Pricing / Product Restrictions. */
+.gffc-shipping-model .field-container { display:flex; flex-direction:column; gap:10px; }
+.gffc-shipping-model .selected-items { display:flex; flex-wrap:wrap; gap:5px; overflow-y:auto; max-height:750px; flex-grow:1; background-color:white !important; color:black !important; }
+.gffc-shipping-model .selected-item { display:flex; align-items:center; margin-bottom:5px; background-color:#e9e9e9; padding:5px 10px; border-radius:5px; max-width:100%; }
+.gffc-shipping-model .selected-item span { margin-right:10px; overflow-wrap:anywhere; }
+.gffc-shipping-model button.gfs-pill-remove { all:unset; color:#f1afae; cursor:pointer; margin-left:10px; flex-shrink:0; }
+.gffc-shipping-model .gfs-rule-delete .fa-trash-alt { color:#f1afae; }
+.gffc-shipping-model button.gfs-pill-remove:focus-visible { outline:2px solid #2271b1; outline-offset:2px; }
+.gffc-shipping-model .add-item-container { display:flex; justify-content:flex-start; align-items:baseline; white-space:pre-wrap; }
+.gffc-shipping-model button.add-item { all:unset; cursor:pointer; color:#2271b1; text-decoration:underline; display:inline-block; font:inherit; }
+.gffc-shipping-model button.add-item:focus-visible { outline:2px solid #2271b1; outline-offset:2px; }
+.gffc-shipping-model .gfs-selector-dialog { width:500px; max-width:calc(100vw - 32px); max-height:calc(100dvh - 32px); padding:10px; border:1px solid #888; border-radius:.3rem; background:#fefefe; color:inherit; box-shadow:0 4px 8px rgba(0,0,0,.2); }
+.gffc-shipping-model .gfs-selector-dialog::backdrop { background:rgba(0,0,0,.4); }
+.gffc-shipping-model .gfs-dialog-header { display:flex; align-items:center; justify-content:space-between; }
+.gffc-shipping-model .gfs-dialog-header .modalHeader { font-weight:bold; font-size:15pt; padding:5px; margin:0; }
+.gffc-shipping-model button.gfs-dialog-close { all:unset; color:red; font-size:28px; font-weight:bold; cursor:pointer; }
+.gffc-shipping-model button.gfs-dialog-close:hover,.gffc-shipping-model button.gfs-dialog-close:focus { color:darkred; text-decoration:none; }
+.gffc-shipping-model .gfs-dialog-body { padding:0; }
+.gffc-shipping-model .gfs-choice-list { flex-grow:1; height:300px; max-height:40dvh; overflow-y:auto; }
+.gffc-shipping-model .gfs-choice-list .gfs-check { display:flex; align-items:center; gap:4px; margin:0 0 .5rem; font:inherit; }
+.gffc-shipping-model .gfs-choice-list .gfs-check input { margin:0; }
+.gffc-shipping-model .gfs-dialog-actions { display:flex; flex-direction:row-reverse; justify-content:flex-end; gap:8px; margin-top:50px; }
+.gffc-shipping-model .gfs-dialog-actions button { padding:.375rem .75rem; font-size:1rem; font-weight:400; line-height:1.5; border-radius:.25rem; }
+.gffc-shipping-model .gfs-dialog-actions .gfs-primary { color:#fff; background-color:#007bff; border-color:#007bff; }
+@media(max-width:700px) {
+    .gffc-shipping-model { padding:16px 0; }
+    .gffc-shipping-model .gfs-grid { grid-template-columns:1fr; }
+    .gffc-shipping-model .gfs-rule-body { padding:0 14px 16px; }
+    .gffc-shipping-model summary { padding:14px; }
+    .gffc-shipping-model .gfs-rule>summary { grid-template-columns:22px minmax(0,1fr); }
+    .gffc-shipping-model .gfs-tools { grid-column:1/-1; grid-row:2; }
+}
+.gffc-shipping-model .gfs-tools button.gfs-icon-button,.gffc-shipping-model button.gfs-icon-button { flex:0 0 32px; width:32px; min-height:32px; padding:0; }
+
+/* Distributor settings modal: compact layout follows the available panel width. */
+.gffc-distributor-cost-panel { padding:8px 0 16px; container-type:inline-size; }
+.gffc-distributor-cost-panel .gfs-intro { margin:14px 0; font-size:13px; }
+.gffc-distributor-cost-panel .gfs-rule>summary { padding:10px 12px; gap:10px; }
+.gffc-distributor-cost-panel .gfs-rule-body { padding:14px; }
+.gffc-distributor-cost-panel .gfs-rule-basics { grid-template-columns:minmax(0,1fr) minmax(110px,.65fr); }
+.gffc-distributor-cost-panel .gfs-rule-basics>.gfs-field:first-child { grid-column:1/-1; }
+.gffc-distributor-cost-panel .gfs-icon-button { width:30px; height:30px; }
+@container(max-width:540px) {
+ .gffc-distributor-cost-panel .gfs-grid { grid-template-columns:minmax(0,1fr); }
+ .gffc-distributor-cost-panel .gfs-rule>summary { flex-wrap:wrap; }
+ .gffc-distributor-cost-panel .gfs-tools { margin-left:auto; }
+}
+
+.gffc-shipping-model .gfs-sort-placeholder { border:2px dashed #8c9aaa; background:#edf4fa; min-height:64px; visibility:visible !important; }
+
+/* GunBroker profiles and rates share one customer-shipping panel. */
+.gffc-shipping-model .gfs-shipping-tabs { display:flex; gap:0; margin:12px 0 18px; border:1px solid #ddd; border-radius:4px; background:#eee; }
+.gffc-shipping-model .gfs-shipping-tabs button.button { flex:1 1 0; min-width:0; min-height:38px; margin:0; padding:8px 12px; border:0; border-right:1px solid #ddd; border-radius:0; background:transparent; color:#495057; font-size:14px; font-weight:500; line-height:1.5; box-shadow:none; }
+.gffc-shipping-model .gfs-shipping-tabs button.button:first-child { border-radius:3px 0 0 3px; }
+.gffc-shipping-model .gfs-shipping-tabs button.button:last-child { border-right:0; border-radius:0 3px 3px 0; }
+.gffc-shipping-model .gfs-shipping-tabs button.button:hover { background:#e2e5e8; color:#1d2327; }
+.gffc-shipping-model .gfs-shipping-tabs button.button[aria-selected="true"] { background:#ddd; color:#1d2327; font-weight:600; }
+.gffc-shipping-model .gfs-shipping-tabs button.button:focus { outline:none; box-shadow:none; }
+.gffc-shipping-model .gfs-shipping-tabs button.button:focus-visible { outline:2px solid #2271b1; outline-offset:-4px; }
+.gffc-shipping-model .gfs-shipping-view[hidden] { display:none !important; }
+.gffc-shipping-model .gfs-shipping-view.gffc-shipping-model { padding:0; }
+.gffc-shipping-model .gfs-shipping-help { margin:0 0 18px; }
+.gffc-shipping-model .gfs-shipping-help > summary { padding:8px 0; font-size:14px; }
+.gffc-shipping-model .gfs-shipping-help-body { padding:14px; border:1px solid #d4dce5; border-radius:4px; background:#f8fafc; }
+.gffc-shipping-model .gfs-shipping-help-body table { width:100%; table-layout:fixed; border-collapse:collapse; margin:0 0 14px; font:inherit; color:inherit; }
+.gffc-shipping-model .gfs-shipping-help-body th,.gffc-shipping-model .gfs-shipping-help-body td { padding:8px; border-bottom:1px solid #d4dce5; vertical-align:top; text-align:left; white-space:normal; overflow-wrap:anywhere; font:inherit; }
+.gffc-shipping-model .gfs-shipping-help-body th { font-weight:600; }
+.gffc-shipping-model .gfs-shipping-help-body ol { margin:0 0 14px; padding-left:22px; list-style:decimal; }
+.gffc-shipping-model .gfs-shipping-help-body li { margin-bottom:8px; }
+.gffc-shipping-model .gfs-shipping-help-body p:last-child { margin-bottom:0; }
+.gffc-shipping-model .gfs-gb-fallback { margin-top:22px; padding:16px 20px; border:1px solid #d4dce5; border-radius:6px; background:#f8fafc; }
+.gffc-shipping-model .gfs-gb-fallback .gfs-errors:empty { display:none; }
+.gffc-shipping-model .gfs-gb-fallback .gfs-field { margin:0; }
+
+/* Shared link styling for Add actions in distributor and target shipping editors. */
+.gffc-shipping-model.gfs-gunbroker-shipping .gfs-shipping-view > .gfs-target-description { box-sizing:border-box; width:100%; margin:0 0 16px; padding:10px; border:1px solid #ccc; background:#e6f4f9; font:14px/1.5 Arial,sans-serif; text-align:left; }
+.gffc-shipping-model button.gfs-target-add,
+.gffc-shipping-model button.gfs-target-add:hover { display:inline-block; min-height:0; height:auto; margin:0 0 16px; padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; color:#2271b1; font:inherit; line-height:1.5; text-align:left; text-decoration:underline; }
+.gffc-distributor-cost-panel .gfs-add-rule { align-items:center; margin:0 0 12px; }
+.gffc-distributor-cost-panel .gfs-add-rule button.gfs-target-add { margin:0; }
+.gffc-distributor-cost-panel .gfs-add-rule + .gfs-rule-list > .gfs-rule:first-child { margin-top:0; }
+
+/* Migration review: scoped typography also overrides modal/theme headings. */
+.gffc-shipping-model:has(>.gfs-migration) { padding-top:8px; }
+.gffc-shipping-model .gfs-migration [hidden] { display:none !important; }
+.gffc-shipping-model .gfs-migration h3 { margin:0 0 8px; font-size:18px; line-height:1.4; font-weight:600; }
+.gffc-shipping-model .gfs-migration p { margin:0 0 14px; font-size:14px; line-height:1.55; }
+.gffc-shipping-model .gfs-migration-hint { color:#536376; }
+.gffc-shipping-model .gfs-migration-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:18px; }
+.gffc-shipping-model .gfs-migration-notice { margin:0 0 18px; padding:12px 16px; border-left:3px solid #2271b1; background:#edf4fa; border-radius:4px; }
+.gffc-shipping-model .gfs-migration-notice p { margin:0; }
+@media(max-width:480px) {
+    .gffc-shipping-model .gfs-migration-actions { flex-direction:column; align-items:stretch; }
+    .gffc-shipping-model .gfs-migration-actions button { width:100%; }
+}
+
+/* A default amount is requested only after the import preview identifies a gap. */
+.gffc-shipping-model .gfs-migration-default { max-width:240px; margin:18px 0; }
+
+/* Generated names remain editable without adding another setting to the model. */
+.gffc-shipping-model .gfs-rule-name-help { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; margin-top:6px; }
+.gffc-shipping-model .gfs-rule-name-help small { margin:0; }
+.gffc-shipping-model button.gfs-use-name { min-height:0; padding:0; margin:0; border:0; background:none; box-shadow:none; color:#2271b1; font:inherit; font-size:13px; line-height:1.5; text-decoration:underline; }
+.gffc-shipping-model button.gfs-use-name[hidden] { display:none !important; }
+
+/* Match the pricing editor’s cost-range indication. */
+.gffc-shipping-model .gfs-range-help { font-size: 12px; color: #b32d2e; margin: 0 0 8px; font-style: italic; font-weight: 600; }
+.gffc-shipping-model button.gfs-add-default[hidden] { display:none !important; }
+
+.gffc-shipping-model button.gfs-retry-check[hidden], .gffc-shipping-model .gfs-validation-status:empty { display:none !important; }

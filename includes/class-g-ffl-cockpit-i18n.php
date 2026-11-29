@@ -31,14 +31,19 @@ class G_ffl_Cockpit_i18n {
 	 * Load the plugin text domain for translation.
 	 *
 	 * @since    1.0.0
+	 * @deprecated Since WordPress 4.6, this is no longer needed for WordPress.org hosted plugins
 	 */
 	public function load_plugin_textdomain() {
 
+		// load_plugin_textdomain() is deprecated since WordPress 4.6
+		// WordPress automatically loads translations for plugins hosted on WordPress.org
+		/*
 		load_plugin_textdomain(
 			'g-ffl-cockpit',
 			false,
 			dirname( dirname( plugin_basename( __FILE__ ) ) ) . '/languages/'
 		);
+		*/
 
 	}
 

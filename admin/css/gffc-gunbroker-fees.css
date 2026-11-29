@@ -1,0 +1,49 @@
+.gffc-gb-fees { margin: 24px 0; border: 1px solid #c8d4df; border-radius: 8px; background: #fff; color: #253447; font-size: 14px; line-height: 1.5; }
+.gffc-gb-fees * { box-sizing: border-box; }
+.gffc-gb-fees [hidden] { display: none !important; }
+.gffc-gb-fees > summary { padding: 16px 18px; background: #f1f6fb; border-radius: 8px; cursor: pointer; font-size: 18px; font-weight: 600; }
+.gffc-gb-fees .gbf-body { padding: 18px; }
+.gffc-gb-fees p { margin: 0 0 12px; font-size: 14px; }
+.gffc-gb-fees .gbf-muted { color: #536376; font-size: 13px; font-weight: 400; }
+.gffc-gb-fees .gbf-zero-hint { padding: 12px 14px; background: #f1f6fb; border-left: 3px solid #8aa3ba; border-radius: 4px; }
+.gffc-gb-fees .gbf-group { margin: 22px 0; padding: 16px 0 0; border: 0; border-top: 1px solid #e0e7ef; min-width: 0; }
+.gffc-gb-fees .gbf-group > legend { padding: 0 10px 0 0; font-size: 16px; font-weight: 600; width: auto; color: #253447; }
+.gffc-gb-fees .gbf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.gffc-gb-fees .gbf-tier-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.gffc-gb-fees .gbf-field { min-width: 0; }
+.gffc-gb-fees label { display: block; margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+.gffc-gb-fees .gbf-input { position: relative; }
+.gffc-gb-fees .gbf-input > span { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; color: #536376; }
+.gffc-gb-fees .gbf-dollar > span { left: 12px; }
+.gffc-gb-fees .gbf-percent > span { right: 12px; }
+.gffc-gb-fees input, .gffc-gb-fees select { display: block; width: 100%; max-width: none; min-height: 42px; padding: 8px 10px; border: 1px solid #8c9aaa; border-radius: 5px; background: #fff; color: #253447; font-size: 14px; line-height: 1.5; margin: 0; }
+.gffc-gb-fees .gbf-dollar > input { padding-left: 28px; }
+.gffc-gb-fees .gbf-percent > input { padding-right: 32px; -moz-appearance: textfield; }
+.gffc-gb-fees .gbf-percent input::-webkit-inner-spin-button, .gffc-gb-fees .gbf-percent input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.gffc-gb-fees .gbf-field > small { display: block; margin-top: 7px; }
+.gffc-gb-fees .gbf-field-error, .gffc-gb-fees .gbf-error { color: #b32d2e; }
+.gffc-gb-fees [aria-invalid=true] { border-color: #b32d2e; }
+.gffc-gb-fees .gbf-preview { padding: 18px; border: 1px solid #cbd7e2; background: #f7fafc; border-radius: 8px; margin: 24px 0; }
+.gffc-gb-fees .gbf-preview h3 { margin: 0 0 8px; font-size: 16px; font-weight: 600; color: #253447; }
+.gffc-gb-fees .gbf-preview .gbf-grid { margin-bottom: 16px; }
+.gffc-gb-fees .gbf-breakdown { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 18px; margin: 14px 0; font-size: 14px; }
+.gffc-gb-fees .gbf-breakdown dt, .gffc-gb-fees .gbf-breakdown dd { margin: 0; padding: 7px 0; }
+.gffc-gb-fees .gbf-breakdown dt { font-weight: 400; overflow-wrap: anywhere; }
+.gffc-gb-fees .gbf-breakdown dd { text-align: right; font-variant-numeric: tabular-nums; }
+.gffc-gb-fees .gbf-breakdown .gbf-total { font-weight: 600; border-top: 1px solid #cbd7e2; margin-top: 5px; padding-top: 12px; }
+.gffc-gb-fees .gbf-breakdown .gbf-buyer-estimate { border-top: 1px solid #e0e7ef; margin-top: 5px; padding-top: 12px; color: #536376; }
+.gffc-gb-fees .gbf-preview .gbf-preview-note { margin-bottom: 0; }
+.gffc-gb-fees .gbf-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.gffc-gb-fees button { cursor: pointer; min-height: 38px; padding: 8px 12px; border: 1px solid #64788d; border-radius: 4px; background: #fff; color: #254d70; font-size: 14px; line-height: 1.4; }
+.gffc-gb-fees button:hover { filter: brightness(.95); }
+.gffc-gb-fees button:focus-visible, .gffc-gb-fees summary:focus-visible, .gffc-gb-fees input:focus-visible, .gffc-gb-fees select:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.gffc-gb-fees .gbf-save-hint { margin-top: 10px; }
+.gffc-gb-fees .gbf-status { margin: 12px 0 0; }
+.gffc-gb-fees .gbf-success { color: #176b3a; }
+@media (max-width: 680px) {
+    .gffc-gb-fees .gbf-tier-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+    .gffc-gb-fees .gbf-grid { grid-template-columns: 1fr; }
+    .gffc-gb-fees .gbf-body, .gffc-gb-fees .gbf-preview { padding: 14px; }
+}

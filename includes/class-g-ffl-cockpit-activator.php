@@ -33,6 +33,20 @@ class G_ffl_Cockpit_Activator {
         if (get_option('woocommerce_ship_to_destination') != 'shipping' ) {
             update_option('woocommerce_ship_to_destination', 'shipping');
         }
+
+		// Add a capability used to allow non-admin users to access Cockpit Product Search.
+		// Site owners can grant this capability to any role/user via a role editor plugin.
+		self::add_caps();
+	}
+
+	/**
+	 * Add custom plugin capabilities.
+	 */
+	private static function add_caps() {
+		$admin_role = get_role('administrator');
+		if ($admin_role) {
+			$admin_role->add_cap('g_ffl_cockpit_product_search');
+		}
 	}
 
 }

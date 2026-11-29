@@ -1,0 +1,102 @@
+/* Shared disclosure headers for target and distributor configuration panels. */
+.gffc-gb-section-header,
+.gffc-distributor-cost-section > summary,
+.gffc-gb-fees summary,
+.gffc-gb-local summary,
+.gffc-gb-local summary span,
+.gffc-gb-local summary strong,
+.gffc-gb-local summary small {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-style: normal;
+    letter-spacing: normal;
+}
+.gffc-gb-fees, .gffc-gb-local, .gffc-distributor-cost-section {
+    margin: 20px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+.gffc-gb-section-header,
+.gffc-distributor-cost-section > summary,
+.gffc-gb-fees > summary,
+.gffc-gb-local > summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #495057;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: left;
+    cursor: pointer;
+}
+.gffc-gb-section-header { margin: 20px 0; }
+.gffc-gb-local > summary .gbl-overview,
+.gffc-gb-local > summary .gbl-overview-title { font: inherit; letter-spacing: inherit; }
+.gffc-gb-local .gbl-rule-title > strong,
+.gffc-gb-local .gbl-selection-heading > strong { font-weight: 600; }
+.gffc-gb-fees .gbf-body, .gffc-gb-local .gbl-body { padding: 16px 0; }
+
+.gffc-distributor-cost-section > summary,
+.gffc-gb-fees summary,
+.gffc-gb-local summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    list-style: none;
+    text-align: left;
+}
+.gffc-distributor-cost-section > summary { gap: 0; }
+.gffc-gb-shipping > summary { gap: 12px; }
+.gffc-distributor-cost-section > summary::-webkit-details-marker,
+.gffc-gb-fees summary::-webkit-details-marker,
+.gffc-gb-local summary::-webkit-details-marker { display: none; }
+.gffc-distributor-cost-section > summary::marker,
+.gffc-gb-fees summary::marker,
+.gffc-gb-local summary::marker { content: ''; }
+
+/* CSS strokes keep every icon identical without depending on an icon font. */
+.gffc-gb-section-header > .accordion-toggle-icon,
+.gffc-gb-shipping > summary::before,
+.gffc-gb-fees summary::before,
+.gffc-gb-local summary::before {
+    content: '';
+    display: inline-block;
+    flex: 0 0 22px;
+    box-sizing: border-box;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #000;
+    border-radius: 3px;
+    color: #495057;
+    background-image: linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+    background-size: 12px 2px, 2px 12px;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: none;
+}
+.gffc-gb-section-header > .accordion-toggle-icon::before { content: none; }
+.gffc-gb-section-header[aria-expanded] > .accordion-toggle-icon { transform: none; }
+.gffc-gb-section-header > .accordion-toggle-icon.fa-minus,
+.gffc-gb-shipping[open] > summary::before,
+.gffc-gb-fees[open] > summary::before,
+.gffc-gb-local[open] > summary::before,
+.gffc-gb-local details[open] > summary::before { background-size: 12px 2px, 0 0; }
+.gffc-distributor-cost-section > summary:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+
+/* Nested disclosures use the same leading icon and vertical spacing. */
+.gffc-gb-local .gbl-rule-details > summary,
+.gffc-gb-local .gbl-selection-method > summary,
+.gffc-gb-local .gbl-blocks > summary,
+.gffc-gb-local .gbl-help > summary,
+.gffc-gb-local .gbl-selector details > summary { padding-top: 12px; padding-bottom: 12px; }
+.gffc-gb-local .gbl-rule-summary::after,
+.gffc-gb-local .gbl-selection-method > summary::after { content: none; display: none; }
